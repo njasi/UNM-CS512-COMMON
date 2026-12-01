@@ -289,6 +289,12 @@ a:hover {
   accent-color: var(--accent);
 }
 
+.controls .form-check-input:checked{
+  background-color: var(--accent);
+  border-color: var(--accent);
+  accent-color: var(--accent);
+}
+
 .controls input[type="range"] {
   width: 10rem;
   accent-color: var(--accent);
